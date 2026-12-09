@@ -1,0 +1,12 @@
+[project]
+name = "xrnav"
+version = "0.1.0"
+description = "Stereo AR headset overlay for navigated spine surgery"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "opencv-python>=4.7"]
+
+[tool.setuptools]
+packages = ["xrnav"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
